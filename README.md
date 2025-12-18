@@ -5,7 +5,7 @@
 **Kelas**: Teknologi Informasi 2
 **Semester**: 2  
 **Mata Kuliah**: Pemrograman Dasar 2 
-**Dosen**: 
+**Dosen**: Rintis Mardika Sunarto S.Kom, M.Kom
 
 ---
 
