@@ -212,56 +212,6 @@ Test yang ada:
 
 ---
 
-## ✅ Checklist Tugas
-
-### 1. Spesifikasi Fungsional (30%)
-
--   [x] User management (register, login, logout)
--   [x] Password di-hash
--   [x] CRUD items
-    -   [x] Create (login required)
-    -   [x] Read (public)
-    -   [x] Update (owner only)
-    -   [x] Delete (owner only)
--   [x] Search & pagination
--   [x] Database migrations
--   [x] Prepared statements (Eloquent ORM)
--   [x] CSRF tokens
--   [x] Input validation
-
-### 2. Security (25%)
-
--   [x] Password hashing (`bcrypt`)
--   [x] Prepared statements (PDO via Eloquent)
--   [x] Session regeneration saat login
--   [x] CSRF protection
--   [x] XSS prevention (Blade escaping)
-
-### 3. Code Quality (15%)
-
--   [x] MVC structure (Laravel)
--   [x] Code modular & rapi
--   [x] Easy to understand
-
-### 4. Database (10%)
-
--   [x] `schema.sql` tersedia
--   [x] `seed.sql` tersedia (sample data)
-
-### 5. Dokumentasi (10%)
-
--   [x] README lengkap
--   [x] Cara install & run
-
-### 6. Bonus (10%)
-
--   [x] Unit testing (PHPUnit)
--   [x] 37 tests passed
-
-**Total: 100%** ✅
-
----
-
 ## 📝 Catatan Pengerjaan
 
 
